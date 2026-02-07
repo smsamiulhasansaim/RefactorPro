@@ -1,0 +1,7 @@
+{
+  "name": "LegacyRefactor Pro",
+  "description": "A high-end engineering dashboard for auditing, debugging, and refactoring legacy PHP and JavaScript codebases using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
